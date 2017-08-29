@@ -1,6 +1,6 @@
 Welcome to the Dobon wiki!
 # About Dobon
-'Dobon' is a card game that can be played by 2 ~ 4 people.
+'Dobon' is a card game that can be played by more than two people.
 
 # Rule
 ## ドボンとは - ルール説明 -
